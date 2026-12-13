@@ -41,7 +41,7 @@ Free tools on the site: demand letter generator and security-deposit deadline ca
 Requires Node.js >= 18. No npm dependencies.
 
 ```bash
-git clone https://github.com/DepositRefundKit/security-deposit-rules.git
+git clone https://github.com/dominiclifuchun-cell/security-deposit-rules.git
 cd security-deposit-rules
 node mcp-server/index.mjs
 # or
