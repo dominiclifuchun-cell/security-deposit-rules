@@ -1,0 +1,13 @@
+{
+  "name": "security-deposit-rules",
+  "description": "Verified US security deposit, tenant repair and judgment-collection rules for all 50 states + DC, checked against official state statute sources.",
+  "source": "https://depositrefundkit.com",
+  "mcpServer": "https://depositrefundkit.com/mcp",
+  "restApi": "https://depositrefundkit.com/api/rules",
+  "verifiedDates": {
+    "depositAndCollection": "2026-11-17",
+    "repair": "2026-11-21"
+  },
+  "license": "Data: CC BY 4.0 (attribute DepositRefundKit, depositrefundkit.com). Code: MIT.",
+  "disclaimer": "General information, not legal advice. DepositRefundKit is not a law firm. Fields that could not be verified from an official source are null and listed under notVerified; do not fill them in from secondary sources."
+}

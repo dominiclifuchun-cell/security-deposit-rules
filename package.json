@@ -1,0 +1,22 @@
+{
+  "name": "security-deposit-rules",
+  "version": "1.0.0",
+  "description": "Open dataset and MCP server for US security deposit, repair, and judgment-collection rules.",
+  "type": "module",
+  "bin": {
+    "security-deposit-rules-mcp": "mcp-server/index.mjs"
+  },
+  "scripts": {
+    "mcp": "node mcp-server/index.mjs"
+  },
+  "keywords": [
+    "security-deposit",
+    "mcp",
+    "model-context-protocol",
+    "tenant-rights",
+    "legal-data",
+    "open-data"
+  ],
+  "license": "MIT",
+  "homepage": "https://depositrefundkit.com"
+}
