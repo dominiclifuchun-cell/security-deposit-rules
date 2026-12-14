@@ -1,5 +1,7 @@
 # Security Deposit Rules
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dominiclifuchun-cell-security-deposit-rules-ebfcd55f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dominiclifuchun-cell-security-deposit-rules-ebfcd55f)
+
 Open, machine-readable US security-deposit, repair, and judgment-collection rules for all 50 states and DC. Maintained by [DepositRefundKit](https://depositrefundkit.com). This repo exists so AI assistants and tenant-facing tools can answer deposit-return, repair-and-deduct, rent-escrow, and small-claims collection questions with citations to official state sources instead of guesses.
 
 ![Data license: CC BY 4.0](https://img.shields.io/badge/data%20license-CC%20BY%204.0-lightgrey) ![Code license: MIT](https://img.shields.io/badge/code%20license-MIT-blue) ![States: 51](https://img.shields.io/badge/states-51-informational) ![Verified: deposit/collection 2026-11-17; repair 2026-11-21](https://img.shields.io/badge/verified-deposit%2Fcollection%202026--11--17%20%7C%20repair%202026--11--21-success)
